@@ -234,6 +234,24 @@
     transition: background-color 0.3s ease, color 0.3s ease;
   }
 
+  /* Theme crossfade: smooth color hand-off when toggling light/dark.
+     Applied to painted surfaces and text; layout properties excluded. */
+  body,
+  body * {
+    transition-property: background-color, border-color, color, fill, stroke, box-shadow;
+    transition-duration: 250ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Interactive states keep their own snappier timing */
+  a,
+  button,
+  .nav-link,
+  .card,
+  .card-flat {
+    transition-duration: 200ms;
+  }
+
   h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
     line-height: 1.15;

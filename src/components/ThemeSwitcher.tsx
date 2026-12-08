@@ -35,7 +35,7 @@ export default function ThemeSwitcher() {
       </button>
 
       {open && (
-        <div className="absolute right-0 mt-2 w-40 rounded-xl shadow-lg border border-border bg-white dark:bg-slate-800 dark:border-slate-700 p-1.5 z-50">
+        <div className="absolute right-0 mt-2 w-40 rounded-xl shadow-lg border border-border bg-surface-elevated p-1.5 z-50">
           {options.map(opt => {
             const Icon = opt.icon;
             const isActive = choice === opt.value;
@@ -45,8 +45,8 @@ export default function ThemeSwitcher() {
                 onClick={() => { setTheme(opt.value); setOpen(false); }}
                 className={`flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
                   isActive
-                    ? 'bg-brand-50 dark:bg-brand-900/40 text-brand-600 dark:text-brand-300'
-                    : 'text-ink-secondary dark:text-slate-300 hover:bg-surface dark:hover:bg-slate-700'
+                    ? 'bg-brand-50 text-brand-600 dark:text-brand-300'
+                    : 'text-ink-secondary hover:bg-surface'
                 }`}
                 role="menuitemradio"
                 aria-checked={isActive}

@@ -105,23 +105,23 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,border-color,box-shadow] duration-300 ${
           isScrolled || location.pathname !== '/'
-            ? 'bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl shadow-md border-b border-border'
-            : 'bg-transparent'
+            ? 'bg-[var(--color-bg-glass)] backdrop-blur-xl shadow-md border-b border-border'
+            : 'bg-transparent border-b border-transparent'
         }`}
       >
         <div className="container-main">
           <nav className="flex items-center justify-between h-16 lg:h-20">
-            {/* Logo */}
-            <Link to="/" className="flex items-center gap-2.5 shrink-0">
-              <div className="flex items-center justify-center w-9 h-9 rounded-lg bg-brand-500 text-white" aria-hidden="true">
-                <BrandLogo className="w-6 h-6" animated />
-              </div>
-              <div className="flex flex-col leading-none">
-                <span className="text-base font-bold text-ink tracking-tight">EvolucentSphere</span>
-                <span className="text-[10px] font-medium text-ink-muted tracking-wide">FLAGSHIP DIVISION</span>
-              </div>
+            {/* Logo lockup */}
+            <Link to="/" className="flex items-center gap-3 shrink-0">
+              <span className="flex items-center justify-center w-9 h-9 rounded-lg bg-gradient-to-br from-brand-400 to-brand-600 text-white shadow-[0_2px_10px_rgba(15,90,213,0.35)]">
+                <BrandLogo className="w-9 h-9 rounded-lg" animated />
+              </span>
+              <span className="flex flex-col justify-center leading-tight">
+                <span className="text-[15px] font-bold text-ink tracking-tight">EvolucentSphere</span>
+                <span className="text-[10px] font-medium text-ink-muted tracking-[0.14em] uppercase">Ecosystem Parent</span>
+              </span>
             </Link>
 
             {/* Desktop Nav */}
