@@ -45,9 +45,9 @@ const industries = [
 
 const metrics = [
   { icon: Globe, value: '30+', label: 'Countries' },
-  { icon: Users, value: '500+', label: 'Clients' },
-  { icon: Shield, value: '99.9%', label: 'Uptime' },
-  { icon: Clock, value: '15+', label: 'Years' },
+  { icon: Users, value: '340+', label: 'Enterprises' },
+  { icon: Shield, value: '99.9%', label: 'Uptime SLA' },
+  { icon: Clock, value: '<2ms', label: 'Fraud Telemetry' },
 ];
 
 const whyChoose = [
@@ -123,7 +123,7 @@ export default function Home() {
       <Hero />
 
       {/* ─── 2. Quick Stats Bar ─── */}
-      <section className="border-y border-border bg-white">
+      <section className="border-y border-border bg-surface">
         <div className="container-main">
           <div className="grid grid-cols-2 lg:grid-cols-4 divide-x divide-border">
             {metrics.map((m, i) => (
@@ -151,7 +151,7 @@ export default function Home() {
       <Services />
 
       {/* ─── 5. Why Choose Us ─── */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-bg">
         <div className="container-main">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
             <div>
@@ -304,7 +304,7 @@ export default function Home() {
       <Technologies />
 
       {/* ─── 8. AI Assistant ─── */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-bg">
         <div className="container-main">
           <div className="text-center mb-10 lg:mb-14">
             <motion.span
