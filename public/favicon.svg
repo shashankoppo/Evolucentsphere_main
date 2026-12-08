@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#3361e1"/>
-  <text x="32" y="43" text-anchor="middle" font-size="30" font-weight="800" font-family="Inter, Arial, sans-serif" letter-spacing="-2" fill="#ffffff">ƎE</text>
+  <defs>
+    <linearGradient id="ee-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#327aef"/>
+      <stop offset="1" stop-color="#0f5ad5"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#ee-g)"/>
+  <g>
+    <text x="32" y="43" text-anchor="middle" font-size="30" font-weight="800" font-family="Inter, Arial, sans-serif" letter-spacing="-2" fill="#ffffff">
+      ƎE
+      <animate attributeName="opacity" values="1;0.75;1" dur="4s" repeatCount="indefinite"/>
+    </text>
+  </g>
 </svg>

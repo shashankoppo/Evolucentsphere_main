@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Building, Heart, Factory, ShoppingCart, Shield, Landmark, ArrowRight, TrendingUp } from 'lucide-react';
+import { Building, Heart, Factory, ShoppingCart, Shield, Landmark, Truck, ArrowRight, TrendingUp } from 'lucide-react';
 import { motion } from 'framer-motion';
 import SEOHead from '../../components/SEOHead';
 
@@ -52,6 +52,14 @@ const industries = [
     description: 'E-governance platforms, smart city infrastructure, FedRAMP-compliant security, and workforce modernization.',
     accent: 'bg-slate-100 text-slate-700',
     stats: '50% Faster Service Delivery',
+  },
+  {
+    icon: Truck,
+    name: 'Logistics & Supply Chain',
+    path: '/industries/logistics',
+    description: 'Route optimization, warehouse automation, real-time shipment visibility, and last-mile delivery solutions for logistics operators.',
+    accent: 'bg-amber-50 text-amber-600',
+    stats: '25% Lower Transport Costs',
   },
 ];
 
@@ -113,7 +121,7 @@ export default function IndustriesIndex() {
               className="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full border border-border shadow-sm"
             >
               <TrendingUp className="w-4 h-4 text-emerald-500" />
-              <span className="text-sm font-semibold text-ink">6 Industries · 500+ Clients · 30+ Countries</span>
+              <span className="text-sm font-semibold text-ink">7 Industries · 340+ Enterprises · 30+ Countries</span>
             </motion.div>
           </div>
         </div>

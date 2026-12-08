@@ -196,22 +196,15 @@ export default function SEOHead({
     height: image?.height || 630,
   };
 
-  // --- Build Comprehensive Keywords ---
-  let allKeywords = [...keywordSets.core, ...keywords];
+  // --- Build Focused Keywords (page keywords first, deduped) ---
+  // Best practice: keep the meta keyword signal tight and page-relevant rather
+  // than dumping every industry/technology keyword onto every page.
+  let allKeywords = [...keywords, ...keywordSets.core];
   
-  // Add service-specific keywords
+  // Add service-specific keywords only when the page declares its category
   if (serviceCategory && keywordSets.services[serviceCategory]) {
     allKeywords = [...allKeywords, ...keywordSets.services[serviceCategory]];
   }
-  
-  // Add industry keywords
-  allKeywords = [...allKeywords, ...keywordSets.industries];
-  
-  // Add technology keywords
-  allKeywords = [...allKeywords, ...keywordSets.technologies];
-  
-  // Add location-based keywords
-  allKeywords = [...allKeywords, ...keywordSets.locations];
   
   // Add target industries if specified
   if (targetIndustries.length > 0) {
@@ -223,8 +216,8 @@ export default function SEOHead({
     allKeywords = [...allKeywords, ...relatedServices];
   }
   
-  // Remove duplicates and join
-  const finalKeywords = [...new Set(allKeywords)].join(', ');
+  // Remove duplicates and cap the list — keyword stuffing dilutes relevance
+  const finalKeywords = [...new Set(allKeywords)].slice(0, 15).join(', ');
 
   // --- Enhanced Structured Data ---
   const schemas = [];

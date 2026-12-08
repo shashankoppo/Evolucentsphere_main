@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ChevronDown, ArrowRight, ExternalLink } from 'lucide-react';
 import ThemeSwitcher from './ThemeSwitcher';
+import BrandLogo from './BrandLogo';
 
 const navLinks = [
   { name: 'Home', href: '/' },
@@ -115,7 +116,7 @@ export default function Navbar() {
             {/* Logo */}
             <Link to="/" className="flex items-center gap-2.5 shrink-0">
               <div className="flex items-center justify-center w-9 h-9 rounded-lg bg-brand-500 text-white" aria-hidden="true">
-                <span className="text-[15px] font-black tracking-[-0.18em] leading-none">ƎE</span>
+                <BrandLogo className="w-6 h-6" animated />
               </div>
               <div className="flex flex-col leading-none">
                 <span className="text-base font-bold text-ink tracking-tight">EvolucentSphere</span>

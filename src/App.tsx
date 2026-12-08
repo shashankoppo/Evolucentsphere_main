@@ -67,6 +67,7 @@ import Manufacturing from './pages/Industries/Manufacturing';
 import Retail from './pages/Industries/Retail';
 import Insurance from './pages/Industries/Insurance';
 import Government from './pages/Industries/Government';
+import Logistics from './pages/Industries/Logistics';
 import IndustriesIndex from './pages/Industries/Index';
 
 import AdminLeads from './pages/admin/AdminLeads';
@@ -151,6 +152,7 @@ export default function App() {
             <Route path="/industries/retail" element={<Layout><Retail /></Layout>} />
             <Route path="/industries/insurance" element={<Layout><Insurance /></Layout>} />
             <Route path="/industries/government" element={<Layout><Government /></Layout>} />
+            <Route path="/industries/logistics" element={<Layout><Logistics /></Layout>} />
 
             {/* Product Routes */}
             <Route path="/products/contactpro-elite" element={<Layout><ContactProElite /></Layout>} />

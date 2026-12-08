@@ -1,19 +1,21 @@
 interface BrandLogoProps {
   className?: string;
   title?: string;
+  animated?: boolean;
 }
 
 /**
- * Official ƎE (EvolucentSphere) monogram mark, rendered as inline SVG so it
- * stays crisp at any size and adapts to light/dark themes via currentColor.
+ * Official ƎE (EvolucentSphere) monogram mark. Inline SVG so it stays crisp at
+ * any size and adapts to light/dark themes via currentColor. With `animated`,
+ * the mark draws itself in on mount and glows on hover.
  */
-export default function BrandLogo({ className = 'h-6 w-6', title = 'EvolucentSphere' }: BrandLogoProps) {
+export default function BrandLogo({ className = 'h-9 w-9', title = 'EvolucentSphere', animated = false }: BrandLogoProps) {
   return (
     <svg
       viewBox="0 0 64 64"
       role="img"
       aria-label={title}
-      className={className}
+      className={`${className} ${animated ? 'brand-logo-animated' : ''}`}
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
@@ -28,6 +30,7 @@ export default function BrandLogo({ className = 'h-6 w-6', title = 'EvolucentSph
         fontFamily="Inter, system-ui, sans-serif"
         letterSpacing="-2"
         fill="#ffffff"
+        className={animated ? 'brand-logo-mark' : undefined}
       >
         ƎE
       </text>

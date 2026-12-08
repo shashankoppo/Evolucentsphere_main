@@ -1,4 +1,4 @@
-import { Building, Heart, Factory, ShoppingCart, Shield, Landmark } from 'lucide-react';
+import { Building, Heart, Factory, ShoppingCart, Shield, Landmark, Truck } from 'lucide-react';
 import type { RelatedIndustry } from '../components/IndustryLayout';
 
 export const allRelatedIndustries: RelatedIndustry[] = [
@@ -8,6 +8,7 @@ export const allRelatedIndustries: RelatedIndustry[] = [
   { name: 'Retail & E-commerce', path: '/industries/retail', icon: ShoppingCart },
   { name: 'Insurance', path: '/industries/insurance', icon: Shield },
   { name: 'Government', path: '/industries/government', icon: Landmark },
+  { name: 'Logistics & Supply Chain', path: '/industries/logistics', icon: Truck },
 ];
 
 export function getRelatedIndustries(excludePath: string): RelatedIndustry[] {
