@@ -83,38 +83,128 @@
     color-scheme: dark;
   }
 
+  /* Global dark-mode adaptation layer: remaps hardcoded light-only
+     utility colors to theme tokens so every page renders correctly. */
   .dark .bg-white:not(.text-white) {
     background-color: var(--color-card-bg) !important;
   }
 
   .dark .bg-gray-50,
-  .dark .bg-gray-100 {
-    background-color: var(--color-surface) !important;
+  .dark .bg-gray-100,
+  .dark .bg-slate-50,
+  .dark .bg-slate-100,
+  .dark .bg-blue-50,
+  .dark .bg-blue-100,
+  .dark .bg-brand-50,
+  .dark .bg-brand-100 {
+    background-color: var(--color-brand-50) !important;
   }
 
-  .dark .bg-gray-200 {
+  .dark .bg-gray-200,
+  .dark .bg-slate-200 {
     background-color: var(--color-border) !important;
   }
 
   .dark .text-gray-900,
-  .dark .text-gray-800 {
+  .dark .text-gray-800,
+  .dark .text-slate-900,
+  .dark .text-slate-800,
+  .dark .text-slate-700 {
     color: var(--color-ink) !important;
   }
 
   .dark .text-gray-700,
-  .dark .text-gray-600 {
+  .dark .text-gray-600,
+  .dark .text-slate-600,
+  .dark .text-slate-500 {
     color: var(--color-ink-secondary) !important;
   }
 
   .dark .text-gray-500,
-  .dark .text-gray-400 {
+  .dark .text-gray-400,
+  .dark .text-slate-400 {
     color: var(--color-ink-muted) !important;
+  }
+
+  .dark .text-brand-600,
+  .dark .text-brand-700 {
+    color: var(--color-brand) !important;
   }
 
   .dark .border-gray-100,
   .dark .border-gray-200,
-  .dark .border-gray-300 {
+  .dark .border-gray-300,
+  .dark .border-slate-100,
+  .dark .border-slate-200,
+  .dark .border-slate-300 {
     border-color: var(--color-border) !important;
+  }
+
+  .dark .border-brand-100,
+  .dark .border-brand-200 {
+    border-color: var(--color-brand-50) !important;
+  }
+
+  .dark .hover\:bg-gray-50:hover,
+  .dark .hover\:bg-gray-100:hover,
+  .dark .hover\:bg-slate-50:hover,
+  .dark .hover\:bg-slate-100:hover,
+  .dark .hover\:bg-brand-50:hover,
+  .dark .hover\:bg-brand-100:hover {
+    background-color: var(--color-brand-50) !important;
+  }
+
+  .dark .hover\:bg-gray-200:hover,
+  .dark .hover\:bg-slate-200:hover {
+    background-color: var(--color-border) !important;
+  }
+
+  .dark .hover\:bg-brand-500:hover {
+    background-color: var(--color-brand) !important;
+  }
+
+  .dark .hover\:text-brand-600:hover,
+  .dark .hover\:text-brand-700:hover {
+    color: var(--color-brand) !important;
+  }
+
+  .dark .hover\:text-gray-900:hover,
+  .dark .hover\:text-gray-800:hover,
+  .dark .hover\:text-slate-900:hover,
+  .dark .hover\:text-slate-800:hover {
+    color: var(--color-ink) !important;
+  }
+
+  .dark .glass-liquid {
+    background: linear-gradient(
+      135deg,
+      rgba(30, 41, 59, 0.9) 0%,
+      rgba(15, 23, 42, 0.8) 50%,
+      rgba(30, 41, 59, 0.85) 100%
+    );
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .dark .glass-button {
+    background: linear-gradient(
+      135deg,
+      rgba(30, 41, 59, 0.9) 0%,
+      rgba(15, 23, 42, 0.85) 100%
+    );
+    border-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-ink);
+  }
+
+  .dark .glass-gradient-blue {
+    background: linear-gradient(135deg, rgba(50, 122, 239, 0.2) 0%, rgba(15, 90, 213, 0.1) 100%);
+  }
+
+  .dark .glass-gradient-purple {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.16) 0%, rgba(124, 58, 237, 0.1) 100%);
+  }
+
+  .dark .glass-gradient-green {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, rgba(5, 150, 105, 0.1) 100%);
   }
 
   html {

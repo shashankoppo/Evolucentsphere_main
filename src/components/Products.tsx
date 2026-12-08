@@ -108,23 +108,23 @@ export default function Products() {
           <div className="grid md:grid-cols-4 gap-8">
             <div>
               <Users className="h-12 w-12 text-brand-500 mx-auto mb-4" />
-              <div className="text-2xl font-bold text-brand-500">10,000+</div>
-              <div className="text-ink-secondary">Active Users</div>
+              <div className="text-2xl font-bold text-brand-500">340+</div>
+              <div className="text-ink-secondary">Enterprises Globally</div>
             </div>
             <div>
               <Shield className="h-12 w-12 text-brand-500 mx-auto mb-4" />
               <div className="text-2xl font-bold text-brand-500">99.9%</div>
-              <div className="text-ink-secondary">Uptime</div>
+              <div className="text-ink-secondary">Uptime SLA</div>
             </div>
             <div>
               <Award className="h-12 w-12 text-brand-500 mx-auto mb-4" />
-              <div className="text-2xl font-bold text-brand-500">50+</div>
-              <div className="text-ink-secondary">Industry Awards</div>
+              <div className="text-2xl font-bold text-brand-500">₹2,400Cr+</div>
+              <div className="text-ink-secondary">Daily Settlement Volume</div>
             </div>
             <div>
               <Star className="h-12 w-12 text-brand-500 mx-auto mb-4" />
-              <div className="text-2xl font-bold text-brand-500">4.9/5</div>
-              <div className="text-ink-secondary">Client Rating</div>
+              <div className="text-2xl font-bold text-brand-500">92%</div>
+              <div className="text-ink-secondary">Forecast Accuracy</div>
             </div>
           </div>
         </div>
