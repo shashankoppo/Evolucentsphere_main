@@ -13,6 +13,7 @@ import {
   Heart,
   ShoppingCart,
   Factory,
+  Truck,
   ArrowUpRight,
   MapPin,
 } from 'lucide-react';
@@ -32,15 +33,19 @@ import Resources from '../components/Resources';
 import Testimonials from '../components/Testimonials';
 import Contact from '../components/Contact';
 import ClientsStrip from '../components/ClientsStrip';
+import Divisions from '../components/Divisions';
+import VaultHostSection from '../components/VaultHostSection';
 import SEOHead from '../components/SEOHead';
 
 /* ─── Inline data ─── */
 
 const industries = [
-  { icon: Building, name: 'Banking & Finance', href: '/industries/banking', desc: 'Digital banking, risk management, fintech' },
-  { icon: Heart, name: 'Healthcare', href: '/industries/healthcare', desc: 'EHR, telemedicine, medical AI' },
-  { icon: Factory, name: 'Manufacturing', href: '/industries/manufacturing', desc: 'Industry 4.0, IoT, smart factories' },
-  { icon: ShoppingCart, name: 'Retail & E-commerce', href: '/industries/retail', desc: 'Omnichannel, personalization, supply chain' },
+  { icon: Landmark, name: 'BFSI & Fintech', href: '/industries/banking', desc: 'Core banking, payments, fraud detection, KYC/AML' },
+  { icon: Heart, name: 'Healthcare & Pharma', href: '/industries/healthcare', desc: 'HIPAA/ABDM EHR, telemedicine, clinical AI' },
+  { icon: Factory, name: 'Manufacturing & IoT', href: '/industries/manufacturing', desc: 'Industry 4.0, predictive maintenance, digital twin' },
+  { icon: ShoppingCart, name: 'E-Commerce & Retail', href: '/industries/retail', desc: 'Headless commerce, AI personalization, omnichannel' },
+  { icon: Building, name: 'Government & PSU', href: '/industries/government', desc: 'E-governance, citizen portals, compliance automation' },
+  { icon: Truck, name: 'Logistics & Supply Chain', href: '/industries/logistics', desc: 'WMS, TMS, route optimization, vendor portals' },
 ];
 
 const metrics = [
@@ -147,7 +152,13 @@ export default function Home() {
       {/* ─── 3. Trusted Clients (DB-backed) ─── */}
       <ClientsStrip />
 
-      {/* ─── 4. Our Services ─── */}
+      {/* ─── 4. Divisions ─── */}
+      <Divisions />
+
+      {/* ─── 5. VaultHost ─── */}
+      <VaultHostSection />
+
+      {/* ─── 6. Services ─── */}
       <Services />
 
       {/* ─── 5. Why Choose Us ─── */}
@@ -255,7 +266,7 @@ export default function Home() {
             </motion.p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {industries.map((ind, i) => (
               <motion.div
                 key={ind.name}
