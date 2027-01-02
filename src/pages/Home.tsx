@@ -13,6 +13,7 @@ import {
   Heart,
   ShoppingCart,
   Factory,
+  Landmark,
   Truck,
   ArrowUpRight,
   MapPin,
@@ -35,6 +36,7 @@ import Contact from '../components/Contact';
 import ClientsStrip from '../components/ClientsStrip';
 import Divisions from '../components/Divisions';
 import VaultHostSection from '../components/VaultHostSection';
+import IntelligenceLayer from '../components/IntelligenceLayer';
 import SEOHead from '../components/SEOHead';
 
 /* ─── Inline data ─── */
@@ -158,7 +160,10 @@ export default function Home() {
       {/* ─── 5. VaultHost ─── */}
       <VaultHostSection />
 
-      {/* ─── 6. Services ─── */}
+      {/* ─── 6. Intelligence Layer ─── */}
+      <IntelligenceLayer />
+
+      {/* ─── 7. Services ─── */}
       <Services />
 
       {/* ─── 5. Why Choose Us ─── */}
